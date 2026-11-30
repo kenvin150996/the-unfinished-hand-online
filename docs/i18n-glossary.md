@@ -117,6 +117,7 @@ Tuyệt Kỹ (Ultimate). Elements (always lowercase mid-sentence): vật lý, l�
 | Socket (noun / verb)                                | ổ khảm / khảm                                        |
 | Equip / Take off / Worn                             | Trang bị / Tháo / Đang trang bị                      |
 | Salvage / Re-ink                                    | Phân giải / Tô lại                                   |
+| Aspect / Imprint / Commonplace Book                 | dấu ấn / Khắc / Sổ Chép Tay                          |
 | Affix                                               | thuộc tính                                           |
 
 ## PK and social

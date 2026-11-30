@@ -958,6 +958,12 @@ zero unless `MMO_AFK_XP`). An ally NPC is sent with its velocity and, while it s
 clear the avatar's typing flag; event kind 47 `Typing` (`actor` the avatar, `value` 1 on, 0 off) goes to the interest
 set. `ZONE_PROTO_VERSION` 4, `ZONE_WIRE_FINGERPRINT` …000f.
 
+**As built (Commonplace Book).** The progress block of `OwnerGear` ends with the aspect codex: `GEAR_CODEX_WORDS` (8)
+`u64` LE, bit `i` aspect `i` learned (`CraftProgress::codex`). The wasm client hands it on as 16 words (low, high
+halves) after meditation. The smith's craft tab lists it, offers an imprint of each fitting aspect on a selected rare
+or legendary, and a recipe with `uses_aspect` offers one craft per fitting aspect; fitting is the server's slot and
+class check, read from the generated `ASPECT_FIT` and `RECIPE_ASPECT` tables. `ZONE_WIRE_FINGERPRINT` …0010.
+
 ### 9.2 `ZEntity` record
 
 The server.md §4.6 record plus RPG fields, same op scheme (full / delta / remove):
